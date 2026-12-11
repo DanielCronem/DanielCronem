@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Daniel Cronem
+# Daniel Cronemberger
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Development;Backend+Development;Java+%7C+Spring+Boot;Always+Learning+New+Technologies" alt="Typing SVG" />
 
